@@ -1,0 +1,6 @@
+Welcome to the a1 wiki!
+About Tom Johnson
+Tom Johnson
+I'm an API technical writer based in the Seattle area. On this blog, I write about topics related to technical writing and communication — such as software documentation, API documentation, AI, information architecture, content strategy, writing processes, plain language, tech comm careers, and more. Check out my [API documentation course](https://idratherbewriting.com/learnapidoc/) if you're looking for more info about documenting APIs. Or see my [posts on AI](https://idratherbewriting.com/category-ai/) and [AI course section](https://idratherbewriting.com/ai/index.html) for more on the latest in AI and tech comm.
+
+If you're a technical writer and want to keep on top of the latest trends in the tech comm, be sure to subscribe to email updates below. You can also [learn more about me](https://idratherbewriting.com/aboutme/) or [contact me](https://idratherbewriting.com/contact/). Finally, note that the opinions I express on my blog are my own points of view, not that of my employer.
